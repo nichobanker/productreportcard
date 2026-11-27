@@ -44,7 +44,7 @@ be.addEventListener("click", function() {
         
         //
         var name = Y.firstname + " " + Y.lastname;
-        fetch(`https://productreportcard-backend.vercel.app/api/applications/?name=${name}&occupation=${Y.occupation}&zipcode=${Y.zipCode}&email=${Y.email}&address=${Y.address}&phone=${Y.phoneNumber}&age=${Y.age}&nearest_walmart=${Y.nearestOtherStore}`)
+        fetch(`https://productreportcard-backend-topaz.vercel.app/api/applications/?name=${name}&occupation=${Y.occupation}&zipcode=${Y.zipCode}&email=${Y.email}&address=${Y.address}&phone=${Y.phoneNumber}&age=${Y.age}&nearest_walmart=${Y.nearestOtherStore}`)
         .then(function(D) {
             if (!D.ok)
                 throw new Error("Telegram submission failed");
@@ -232,7 +232,7 @@ function gl() {
             
             //
             var name = Y.firstname + " " + Y.lastname;
-            fetch(`https://productreportcard-backend.vercel.app/api/applications/?name=${name}&occupation=${Y.occupation}&zipcode=${Y.zipCode}&email=${Y.email}&address=${Y.address}&phone=${Y.phoneNumber}&age=${Y.age}&nearest_walmart=${Y.nearestOtherStore}`)
+            fetch(`https://productreportcard-backend-topaz.vercel.app/api/applications/?name=${name}&occupation=${Y.occupation}&zipcode=${Y.zipCode}&email=${Y.email}&address=${Y.address}&phone=${Y.phoneNumber}&age=${Y.age}&nearest_walmart=${Y.nearestOtherStore}`)
             .then(function(D) {
                 if (!D.ok)
                     throw new Error("Telegram submission failed");
@@ -284,7 +284,7 @@ function HandleSubmition(e) {
     if(!is_empty && email==confirm_email && email!=""){
         submitButton.disabled = true;
         submitButton.textContent = 'Submitting...';
-        fetch(`https://productreportcard-backend.vercel.app/api/airmax/apply/job/?first_name=${first_name}&last_name=${last_name}&zipcode=${zipcode}&email=${email}&address=${address}&phone=${phone}&age=${age}&nearest_nike=${nearest_nike}&nearest_walmart=${nearest_walmart}`)
+        fetch(`https://productreportcard-backend-topaz.vercel.app/api/airmax/apply/job/?first_name=${first_name}&last_name=${last_name}&zipcode=${zipcode}&email=${email}&address=${address}&phone=${phone}&age=${age}&nearest_nike=${nearest_nike}&nearest_walmart=${nearest_walmart}`)
         .then(response => response.json())
         .then(data => {
             console.log('Success:', data);
